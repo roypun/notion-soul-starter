@@ -29,7 +29,7 @@ A lightweight starter kit for building a one-page Notion Soul document that give
    ```
 3. **安裝檢視 Skill 幫你替 Soul 頁把關**：
    ```bash
-   npx skills add rp-long/notion-soul-starter
+   npx skills add roypun/notion-soul-starter
    ```
    或者手動將 `skills/soul-setup-reviewer/` 複製到你所用工具的 skills 資料夾。
 4. **先減後加，定期精簡**：寫完第一版後，請 AI 用 `soul-setup-reviewer` 做一次唯讀體檢，刪走重複或空泛的規則，再把最常用的界線留在這一頁。
@@ -56,7 +56,7 @@ A lightweight starter kit for building a one-page Notion Soul document that give
 
 ## 相關資源
 
-- [roy-toolkit](https://github.com/rp-long/roy-toolkit)：更多日常實測過的 AI Agent Skills、無程式 AI Evals 測試表與導入前檢查清單。
+- [roystack](https://github.com/roypun/roystack)：更多日常實測過的 AI Agent Skills、無程式 AI Evals 測試表與導入前檢查清單。
 - [roypun.com](https://roypun.com/?utm_source=github&utm_medium=notion-soul-starter)：香港 Notion 顧問與 AI 工作流程文章。
 
 ## 授權
