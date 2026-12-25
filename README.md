@@ -27,11 +27,13 @@ A lightweight starter kit for building a one-page Notion Soul document that give
    ```markdown
    At conversation start, read my live Notion Soul page at <your-notion-page-url> through authenticated Notion MCP before making changes.
    ```
-3. **安裝檢視 Skill 幫你替 Soul 頁把關**：
-   ```bash
-   npx skills add roypun/notion-soul-starter
-   ```
-   或者手動將 `skills/soul-setup-reviewer/` 複製到你所用工具的 skills 資料夾。
+3. **加入檢視 Skill 幫你替 Soul 頁把關（選一條路徑即可）**：
+   - **存進 Notion（推薦跨工具共用）**：打開 [skills/soul-setup-reviewer/SKILL.md](skills/soul-setup-reviewer/SKILL.md)，按 **Copy raw file** 貼進你的 Notion Skills 資料庫或頁面。
+   - **本機安裝（Claude Code、Codex、Cursor、Antigravity）**：
+     ```bash
+     npx skills add roypun/notion-soul-starter
+     ```
+   只保留 Notion 或本機其中一邊作唯一正本，避免兩邊同時修改造成版本不一致。
 4. **先減後加，定期精簡**：寫完第一版後，請 AI 用 `soul-setup-reviewer` 做一次唯讀體檢，刪走重複或空泛的規則，再把最常用的界線留在這一頁。
 
 ---
