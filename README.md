@@ -58,7 +58,8 @@ A lightweight starter kit for building a one-page Notion Soul document that give
 
 ## 相關資源
 
-- [roystack](https://github.com/roypun/roystack)：更多日常實測過的 AI Agent Skills、無程式 AI Evals 測試表與導入前檢查清單。
+- [roystack](https://github.com/roypun/roystack)：Notion × AI 四步工作循環 Skills（Design -> Capture -> Review -> Evolve）、無程式 AI Evals 測試表與檢查清單。
+- [hk-cantonese-unslop](https://github.com/roypun/hk-cantonese-unslop)：香港書面繁體中文與廣東話口語去 AI 味 Skill 與個人寫作風格範本。
 - [roypun.com](https://roypun.com/?utm_source=github&utm_medium=notion-soul-starter)：香港 Notion 顧問與 AI 工作流程文章。
 
 ## 授權
